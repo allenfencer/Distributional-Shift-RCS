@@ -47,6 +47,8 @@ class CosineLRScheduler:
         
         """
         usage example ->
+
+        (keep these values for training the ettin encoder for all the datasets)
         
         PEAK_LR = 5e-5
         END_LR = 1e-8
