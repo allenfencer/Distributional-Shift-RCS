@@ -8,4 +8,4 @@
 
 ### Training on Amazon reviews and testing with other reviews (IMDB, YELP, Glassdoor)
 ### Training on some classes of news corpus and testing on the remaining
-### Training on some classes of questions asked on Yahoo and testing on remaining classes (https://drive.google.com/file/d/1lqZa6QbbSva740HxVjz0B6NhybOs7n87/view?usp=sharing)
+### Training on some classes of questions asked on Yahoo and testing on remaining classes (https://drive.google.com/file/d/1qnS2nsO2XeKOKhtLBdZO4nQCGOcccpiu/view?usp=sharing)
