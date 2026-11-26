@@ -91,7 +91,7 @@ class Classifier(nn.Module):
         self.electra = AutoModel.from_pretrained(name)
         self.cls_head = nn.Linear(dim,n_classes)
         
-    def masked_avg_pool(x,mask):
+    def masked_avg_pool(self,x,mask):
         if mask is None:
             return x.mean(dim=1)
 
